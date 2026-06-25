@@ -1,0 +1,71 @@
+@import url("https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700&family=Plus+Jakarta+Sans:wght@300;400;500;600;700&display=swap");
+
+:root {
+  --font-primary: "Outfit", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+  --font-secondary: "Plus Jakarta Sans", sans-serif;
+  --bg: #f8fafc;
+  --surface: #ffffff;
+  --field: #f1f5f9;
+  --border: #e2e8f0;
+  --border-strong: #cbd5e1;
+  --ink: #0f172a;
+  --muted: #64748b;
+  --dim: #94a3b8;
+  --teal: #0f766e;
+  --teal-dark: #0f766e;
+  --teal-glow: rgba(15, 118, 110, 0.1);
+  --success: #10b981;
+  --danger: #ef4444;
+  --warning: #f59e0b;
+  --button-text: #ffffff;
+  --shadow: 0 1px 2px 0 rgba(0, 0, 0, 0.05);
+  --shadow-lg: 0 10px 15px -3px rgba(0, 0, 0, 0.04), 0 4px 6px -4px rgba(0, 0, 0, 0.04);
+  color-scheme: light;
+  font-family: var(--font-primary);
+  font-size: 14px;
+  color: var(--ink);
+  background: var(--bg);
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  min-width: 320px;
+  min-height: 100vh;
+  margin: 0;
+  font-size: 14px;
+  color: var(--ink);
+  overflow-x: hidden;
+  background: var(--bg);
+}
+
+::selection {
+  color: #ffffff;
+  background: var(--teal);
+}
+
+:root.dark {
+  --bg: #0a0a0b;
+  --surface: #161618;
+  --field: #202023;
+  --border: rgba(255, 255, 255, 0.08);
+  --border-strong: rgba(255, 255, 255, 0.15);
+  --ink: #f3f4f6;
+  --muted: #a1a1aa;
+  --dim: #71717a;
+  --teal: #14b8a6;
+  --teal-dark: #14b8a6;
+  --teal-glow: rgba(20, 184, 166, 0.15);
+  --danger: #f87171;
+  --warning: #fbbf24;
+  --button-text: #0f172a;
+  --shadow: 0 1px 2px 0 rgba(0, 0, 0, 0.5);
+  --shadow-lg: 0 10px 15px -3px rgba(0, 0, 0, 0.4), 0 4px 6px -4px rgba(0, 0, 0, 0.4);
+  color-scheme: dark;
+}
